@@ -69,6 +69,82 @@
         @media (max-width: 360px) {
             .founder-title { font-size: 0.82rem; }
         }
+
+        /* Career path displayed directly below the profile picture */
+        .career-path {
+            width: min(900px, 94%);
+            margin: 22px auto 28px;
+            padding: 18px 20px;
+            box-sizing: border-box;
+            text-align: center;
+            border: 1px solid rgba(22, 119, 210, 0.22);
+            border-radius: 16px;
+            background: linear-gradient(135deg, rgba(22, 119, 210, 0.06), rgba(0, 191, 255, 0.04));
+        }
+
+        .career-path-label {
+            margin: 0 0 14px;
+            color: #1677d2;
+            font-size: 0.76rem;
+            font-weight: 800;
+            letter-spacing: 0.16em;
+        }
+
+        .career-path-label i {
+            margin-right: 7px;
+        }
+
+        .career-path-steps {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            color: #374151;
+            font-size: 0.92rem;
+            font-weight: 600;
+            line-height: 1.5;
+        }
+
+        .career-path-steps span {
+            padding: 7px 12px;
+            border-radius: 9px;
+            background: rgba(255, 255, 255, 0.75);
+            border: 1px solid rgba(22, 119, 210, 0.14);
+        }
+
+        .career-path-steps .career-arrow {
+            color: #1677d2;
+            font-size: 0.75rem;
+        }
+
+        .career-path-steps .career-goal {
+            color: #fff;
+            background: #1677d2;
+            border-color: #1677d2;
+            font-weight: 800;
+        }
+
+        @media (max-width: 600px) {
+            .career-path {
+                margin: 16px auto 22px;
+                padding: 15px 12px;
+            }
+
+            .career-path-steps {
+                gap: 8px;
+                font-size: 0.82rem;
+            }
+
+            .career-path-steps span {
+                padding: 6px 9px;
+            }
+
+            .career-path-steps .career-arrow {
+                font-size: 0.65rem;
+            }
+        }
+
     </style>
 
 </head>
@@ -84,6 +160,20 @@
     <!-- Profile & Main Content Section -->
     <main class="container">
         <img class="img" src="uploads/WEB-PICS/mikhil.jpg" alt="Profile Picture">
+
+        <!-- CAREER PATH UNDER PROFILE PICTURE -->
+        <section class="career-path" aria-label="Career path">
+            <p class="career-path-label"><i class="fa-solid fa-route"></i> MY CAREER PATH</p>
+            <div class="career-path-steps">
+                <span>Microelectronics</span>
+                <i class="fa-solid fa-chevron-right career-arrow"></i>
+                <span>VLSI &amp; RTL Design</span>
+                <i class="fa-solid fa-chevron-right career-arrow"></i>
+                <span>AI-Assisted Chip Design</span>
+                <i class="fa-solid fa-chevron-right career-arrow"></i>
+                <span class="career-goal">AMD</span>
+            </div>
+        </section>
 
         <h1>Kunuku Mikhil Sri Sai</h1>
 
